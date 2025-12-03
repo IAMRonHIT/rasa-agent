@@ -1,0 +1,13 @@
+recipe: default.v1
+language: en
+
+pipeline:
+- name: LLMCommandGenerator
+  llm:
+    model: "gemini-pro"
+    provider: "gemini"
+
+policies:
+- name: FlowPolicy
+
+assistant_id: travel_agent_bot

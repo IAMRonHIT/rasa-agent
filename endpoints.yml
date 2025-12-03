@@ -1,0 +1,9 @@
+model_groups:
+  - id: gemini_group
+    models:
+    - model: gemini-pro
+      provider: "gemini"
+      api_key: "${GEMINI_API_KEY}"
+
+action_endpoint:
+  url: "http://localhost:5055/webhook"

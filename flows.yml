@@ -1,0 +1,20 @@
+flows:
+  book_trip:
+    description: "Book a trip including flights and accommodation"
+    steps:
+      - collect: destination
+      - collect: travel_dates
+      - collect: number_of_guests
+      - action: action_search_options
+      - action: action_present_options
+      - collect: credit_card_number
+      - collect: credit_card_expiry
+      - collect: credit_card_cvv
+      - action: action_process_payment
+      - action: action_confirm_booking
+
+  research_trip:
+    description: "Research a location for outings and reservations"
+    steps:
+      - collect: destination
+      - action: action_research_location
