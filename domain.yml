@@ -1,0 +1,89 @@
+version: "3.1"
+
+intents:
+  - greet
+  - goodbye
+
+slots:
+  destination:
+    type: text
+    mappings:
+    - type: from_llm
+
+  origin:
+    type: text
+    mappings:
+    - type: from_llm
+
+  travel_dates:
+    type: text
+    mappings:
+    - type: from_llm
+
+  return_date:
+    type: text
+    mappings:
+    - type: from_llm
+
+  budget:
+    type: text
+    mappings:
+    - type: from_llm
+
+  number_of_guests:
+    type: float
+    mappings:
+    - type: from_llm
+
+  credit_card_number:
+    type: text
+    mappings:
+    - type: from_llm
+
+  credit_card_expiry:
+    type: text
+    mappings:
+    - type: from_llm
+
+  credit_card_cvv:
+    type: text
+    mappings:
+    - type: from_llm
+
+responses:
+  utter_greet:
+  - text: "Hello! I am your AI travel agent. I can help you book flights, hotels, Airbnbs, and plan your trip. How can I help you today?"
+
+  utter_goodbye:
+  - text: "Goodbye! Have a safe trip."
+
+  utter_ask_destination:
+  - text: "Where would you like to go?"
+
+  utter_ask_origin:
+  - text: "Where are you traveling from?"
+
+  utter_ask_travel_dates:
+  - text: "When are you planning to travel?"
+
+  utter_ask_return_date:
+  - text: "When will you return?"
+
+  utter_ask_budget:
+  - text: "What is your budget for this trip?"
+
+  utter_ask_payment_details:
+  - text: "Please provide your credit card details to proceed with the booking."
+
+  utter_ask_credit_card_number:
+  - text: "What is your credit card number?"
+
+  utter_ask_credit_card_expiry:
+  - text: "What is the expiry date (MM/YY)?"
+
+  utter_ask_credit_card_cvv:
+  - text: "What is the CVV?"
+
+session_config:
+  session_expiration_time: 60
+  carry_over_slots_to_new_session: true
